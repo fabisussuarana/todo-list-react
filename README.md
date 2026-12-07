@@ -1,3 +1,6 @@
+# todo-list-react
+Projeto feito para praticar testes em React usando Jest e Testing Library no curso da Alura
+
 ![](thumbnail.png)
 
 # Testando um App de to-do list de Estudos
@@ -46,13 +49,3 @@ npm start
 ```
 
 4. Acesse no navegador: [http://localhost:5173](http://localhost:5173) (Vite).
-
-## 📚 Mais informações do curso
-
-Gostou da ideia e quer aprender com as aula? O passo a passo completo, desde a instalação até a criação de todos os testes, faz parte do curso da carreira React da Alura, com foco em experiência real de desenvolvimento, boas práticas e conceitos importantes para os devs.
-
-Se quiser experimentar, explore o código e aumente a cobertura de testes do projeto utilizando tudo que aprendeu!
-
----
-
-Aguardo você no próximo curso ou no [Manual do Front](https://www.youtube.com/@manualdofront), até a próxima 🚀
